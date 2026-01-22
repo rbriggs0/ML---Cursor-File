@@ -13,6 +13,12 @@ files locally and place them in the `data/` directory with these names:
 
 If you use different paths, pass them as command line arguments.
 
+Install the Python dependency:
+
+```bash
+python3 -m pip install pandas
+```
+
 ## Run the analysis
 
 ```bash
